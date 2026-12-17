@@ -7,6 +7,7 @@
 - [Twig Components](#twig-components)
 - [Custom providers](#custom-providers)
 - [Using it from a DDD / hexagonal application](#using-it-from-a-ddd--hexagonal-application)
+  - [Known limitations](#known-limitations)
 - [FrankenPHP worker mode](#frankenphp-worker-mode)
 - [Overriding templates (REQ-TWIG-001)](#overriding-templates-req-twig-001)
 
